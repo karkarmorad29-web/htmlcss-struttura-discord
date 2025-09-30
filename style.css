@@ -48,11 +48,26 @@ header {
     text-align: right;
 }
 
-#header-secondo {
+.quadro-content {
+    background-color: blueviolet;
+    width: 80%;
+    
+
+}
+
+.quadro-container {
+    justify-content: center;
+    min-height: 250px;
+    padding: 1em;
+}
+
+
+
+.quadro {
     background-color: blue;
+    justify-content: center;
     margin-top: 10px;
-    min-height: auto;
-    width: 50%;
+   
 }
 
 .colonna-uno {
@@ -107,7 +122,7 @@ margin-bottom: 20px;
 } 
 
 footer {
-    background-color: white;
+    background-color: black;
 }
 
 .foot-p {
@@ -129,9 +144,9 @@ margin-bottom: 20px;
 }
 
 .vuoto {
-    background-color: aquamarine;
+    background-color: rgb(209, 215, 213);
     margin-top: 20px 0;
-    width: 5px;
+    width: 55%;
 }
 
 
