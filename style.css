@@ -55,6 +55,83 @@ header {
     width: 50%;
 }
 
-header-container
+.colonna-uno {
+background-color: brown;
+width: 60%;
+min-height: 400px;
+margin-top: 20px;
+margin-bottom: 20px;
+}
 
-    
+.colonna-due {
+    background-color: blueviolet;
+    width: 40%;
+    min-height: 400px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+} 
+.acqua {
+    background-color: aqua;
+
+     
+}
+
+.giallo{
+    background-color: yellowgreen;
+}
+
+.colonna-unica {
+    background-color: burlywood;
+width: 100%;
+min-height: 400px;
+margin-top: 20px;
+margin-bottom: 20px;
+}
+
+.colonna-uno-p {
+background-color: brown;
+width: 40%;
+min-height: 400px;
+margin-top: 20px;
+margin-bottom: 20px;
+}
+
+.colonna-due-g {
+    background-color: blueviolet;
+    width: 60%;
+    min-height: 400px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+} 
+
+footer {
+    background-color: white;
+}
+
+.foot-p {
+    background-color: #06927f;
+width: 20%;
+min-height: 400px;
+margin-top: 10px;
+margin-bottom: 20px;
+
+}
+
+.foot-g {
+   background-color: lch(58.86% 48.23 268.07);
+    width: 80%;
+    min-height: 400px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    column-count: automi;
+}
+
+.vuoto {
+    background-color: aquamarine;
+    margin-top: 20px 0;
+    width: 5px;
+}
+
+
